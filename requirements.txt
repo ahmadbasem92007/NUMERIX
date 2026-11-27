@@ -1,0 +1,7 @@
+customtkinter
+numpy
+sympy
+matplotlib
+pandas
+openpyxl
+reportlab

@@ -1,0 +1,175 @@
+[
+    {
+        "method": "Jacobi Method",
+        "inputs": "Iterations: 13\nFinal Error: 5.71559213533579e-05\nConverged: True\n\nConvergence Analysis:\nStrictly Diagonally Dominant\nThe matrix is strictly diagonally dominant. This is a sufficient condition for convergence of Jacobi and Gauss-Seidel methods.\n\nResidual Error Analysis:\nResidual Vector: [-5.715592135402403e-05, -9.64506172831392e-05]\nAbsolute Residual: 9.6450617283e-05\nRelative Residual: 5.2135363098e-06\nSolution Quality: Acceptable",
+        "result": "Solution: [1.9000075  1.40002715] | Converged: True",
+        "date": "2026-11-26 13:07:20"
+    },
+    {
+        "method": "Doolittle Method",
+        "inputs": "L Matrix:\n[[1.  0. ]\n [0.5 1. ]]\n\nU Matrix:\n[[4.  1. ]\n [0.  2.5]]\n\nResidual Error Analysis:\nResidual Vector: [0.0, 8.881784197001252e-16]\nAbsolute Residual: 8.8817841970e-16\nRelative Residual: 4.8009644308e-17\nSolution Quality: Excellent",
+        "result": "Solution: [1.9 1.4]",
+        "date": "2026-11-26 13:05:06"
+    },
+    {
+        "method": "Jacobi Method",
+        "inputs": "Iterations: 13\nFinal Error: 5.71559213533579e-05\nConverged: True\n\nConvergence Analysis:\nStrictly Diagonally Dominant\nThe matrix is strictly diagonally dominant. This is a sufficient condition for convergence of Jacobi and Gauss-Seidel methods.\n\nResidual Error Analysis:\nResidual Vector: [-5.715592135402403e-05, -9.64506172831392e-05]\nAbsolute Residual: 9.6450617283e-05\nRelative Residual: 5.2135363098e-06\nSolution Quality: Acceptable",
+        "result": "Solution: [1.9000075  1.40002715] | Converged: True",
+        "date": "2026-11-26 12:47:58"
+    },
+    {
+        "method": "Doolittle Method",
+        "inputs": "L Matrix:\n[[1.  0. ]\n [0.5 1. ]]\n\nU Matrix:\n[[4.  1. ]\n [0.  2.5]]\n\nResidual Error Analysis:\nResidual Vector: [0.0, 8.881784197001252e-16]\nAbsolute Residual: 8.8817841970e-16\nRelative Residual: 4.8009644308e-17\nSolution Quality: Excellent",
+        "result": "Solution: [1.9 1.4]",
+        "date": "2026-11-26 12:45:38"
+    },
+    {
+        "method": "Gauss-Seidel Method",
+        "inputs": "Iterations: 7\nFinal Error: 3.750857338813418e-05\nConverged: True\n\nConvergence Analysis:\nStrictly Diagonally Dominant\nThe matrix is strictly diagonally dominant. This is a sufficient condition for convergence of Jacobi and Gauss-Seidel methods.\n\nResidual Error Analysis:\nResidual Vector: [-2.5005715592385513e-05, 0.0]\nAbsolute Residual: 2.5005715592e-05\nRelative Residual: 1.3516575618e-06\nSolution Quality: Acceptable",
+        "result": "Solution: [1.9000075 1.399995 ] | Converged: True",
+        "date": "2026-11-25 14:44:21"
+    },
+    {
+        "method": "Jacobi Method",
+        "inputs": "Iterations: 13\nFinal Error: 5.71559213533579e-05\nConverged: True\n\nConvergence Analysis:\nStrictly Diagonally Dominant\nThe matrix is strictly diagonally dominant. This is a sufficient condition for convergence of Jacobi and Gauss-Seidel methods.\n\nResidual Error Analysis:\nResidual Vector: [-5.715592135402403e-05, -9.64506172831392e-05]\nAbsolute Residual: 9.6450617283e-05\nRelative Residual: 5.2135363098e-06\nSolution Quality: Acceptable",
+        "result": "Solution: [1.9000075  1.40002715] | Converged: True",
+        "date": "2026-11-25 14:43:49"
+    },
+    {
+        "method": "Doolittle Method",
+        "inputs": "L Matrix:\n[[1.  0. ]\n [0.5 1. ]]\n\nU Matrix:\n[[4.  1. ]\n [0.  2.5]]\n\nResidual Error Analysis:\nResidual Vector: [0.0, 8.881784197001252e-16]\nAbsolute Residual: 8.8817841970e-16\nRelative Residual: 4.8009644308e-17\nSolution Quality: Excellent",
+        "result": "Solution: [1.9 1.4]",
+        "date": "2026-11-25 14:43:15"
+    },
+    {
+        "method": "Jacobi Method",
+        "inputs": "Iterations: 13\nFinal Error: 5.71559213533579e-05\nConverged: True\n\nConvergence Analysis:\nStrictly Diagonally Dominant\nThe matrix is strictly diagonally dominant. This is a sufficient condition for convergence of Jacobi and Gauss-Seidel methods.\n\nResidual Error Analysis:\nResidual Vector: [-5.715592135402403e-05, -9.64506172831392e-05]\nAbsolute Residual: 9.6450617283e-05\nRelative Residual: 5.2135363098e-06\nSolution Quality: Acceptable",
+        "result": "Solution: [1.9000075  1.40002715] | Converged: True",
+        "date": "2026-11-25 14:37:48"
+    },
+    {
+        "method": "Doolittle Method",
+        "inputs": "L Matrix:\n[[1.  0. ]\n [0.5 1. ]]\n\nU Matrix:\n[[4.  1. ]\n [0.  2.5]]\n\nResidual Error Analysis:\nResidual Vector: [0.0, 8.881784197001252e-16]\nAbsolute Residual: 8.8817841970e-16\nRelative Residual: 4.8009644308e-17\nSolution Quality: Excellent",
+        "result": "Solution: [1.9 1.4]",
+        "date": "2026-11-25 14:36:59"
+    },
+    {
+        "method": "Doolittle Method",
+        "inputs": "L Matrix:\n[[1.  0. ]\n [0.5 1. ]]\n\nU Matrix:\n[[4.  1. ]\n [0.  2.5]]\n\nResidual Error Analysis:\nResidual Vector: [0.0, 8.881784197001252e-16]\nAbsolute Residual: 8.8817841970e-16\nRelative Residual: 4.8009644308e-17\nSolution Quality: Excellent",
+        "result": "Solution: [1.9 1.4]",
+        "date": "2026-11-24 21:21:49"
+    },
+    {
+        "method": "Test Method",
+        "inputs": {
+            "A": [
+                [
+                    1,
+                    2
+                ],
+                [
+                    3,
+                    4
+                ]
+            ]
+        },
+        "result": "Test Result",
+        "date": "2026-11-24 21:10:45"
+    },
+    {
+        "method": "Doolittle Method",
+        "inputs": "L Matrix:\n[[1.  0. ]\n [0.5 1. ]]\n\nU Matrix:\n[[4.  1. ]\n [0.  2.5]]\n\nResidual Error Analysis:\nResidual Vector: [0.0, 8.881784197001252e-16]\nAbsolute Residual: 8.8817841970e-16\nRelative Residual: 4.8009644308e-17\nSolution Quality: Excellent",
+        "result": "Solution: [1.9 1.4]",
+        "date": "2026-11-24 21:00:23"
+    },
+    {
+        "method": "Doolittle Method",
+        "inputs": "L Matrix:\n[[1.  0. ]\n [0.5 1. ]]\n\nU Matrix:\n[[4.  1. ]\n [0.  2.5]]\n\nResidual Error Analysis:\nResidual Vector: [0.0, 8.881784197001252e-16]\nAbsolute Residual: 8.8817841970e-16\nRelative Residual: 4.8009644308e-17\nSolution Quality: Excellent",
+        "result": "Solution: [1.9 1.4]",
+        "date": "2026-11-24 20:56:23"
+    },
+    {
+        "method": "Doolittle Method",
+        "inputs": "L Matrix:\n[[1.  0. ]\n [0.5 1. ]]\n\nU Matrix:\n[[4.  1. ]\n [0.  2.5]]\n\nResidual Error Analysis:\nResidual Vector: [0.0, 8.881784197001252e-16]\nAbsolute Residual: 8.8817841970e-16\nRelative Residual: 4.8009644308e-17\nSolution Quality: Excellent",
+        "result": "Solution: [1.9 1.4]",
+        "date": "2026-11-24 20:51:15"
+    },
+    {
+        "method": "Doolittle Method",
+        "inputs": "L Matrix:\n[[1.  0. ]\n [0.5 1. ]]\n\nU Matrix:\n[[4.  1. ]\n [0.  2.5]]\n\nResidual Error Analysis:\nResidual Vector: [0.0, 8.881784197001252e-16]\nAbsolute Residual: 8.8817841970e-16\nRelative Residual: 4.8009644308e-17\nSolution Quality: Excellent",
+        "result": "Solution: [1.9 1.4]",
+        "date": "2026-11-24 20:48:54"
+    },
+    {
+        "method": "Doolittle Method",
+        "inputs": "L Matrix:\n[[1.  0. ]\n [0.5 1. ]]\n\nU Matrix:\n[[4.  1. ]\n [0.  2.5]]\n\nResidual Error Analysis:\nResidual Vector: [0.0, 8.881784197001252e-16]\nAbsolute Residual: 8.8817841970e-16\nRelative Residual: 4.8009644308e-17\nSolution Quality: Excellent",
+        "result": "Solution: [1.9 1.4]",
+        "date": "2026-11-24 20:44:22"
+    },
+    {
+        "method": "Doolittle Method",
+        "inputs": "L Matrix:\n[[1.  0. ]\n [0.5 1. ]]\n\nU Matrix:\n[[4.  1. ]\n [0.  2.5]]\n\nResidual Error Analysis:\nResidual Vector: [0.0, 8.881784197001252e-16]\nAbsolute Residual: 8.8817841970e-16\nRelative Residual: 4.8009644308e-17\nSolution Quality: Excellent",
+        "result": "Solution: [1.9 1.4]",
+        "date": "2026-11-24 20:40:35"
+    },
+    {
+        "method": "Jacobi Method",
+        "inputs": "Iterations: 13\nFinal Error: 5.71559213533579e-05\nConverged: True\n\nConvergence Analysis:\nStrictly Diagonally Dominant\nThe matrix is strictly diagonally dominant. This is a sufficient condition for convergence of Jacobi and Gauss-Seidel methods.",
+        "result": "Solution: [1.9000075  1.40002715] | Converged: True",
+        "date": "2026-11-24 20:35:47"
+    },
+    {
+        "method": "Doolittle Method",
+        "inputs": "L Matrix:\n[[1.  0. ]\n [0.5 1. ]]\n\nU Matrix:\n[[4.  1. ]\n [0.  2.5]]",
+        "result": "Solution: [1.9 1.4]",
+        "date": "2026-11-24 20:32:03"
+    },
+    {
+        "method": "Doolittle Method",
+        "inputs": "L Matrix:\n[[1.  0. ]\n [0.5 1. ]]\n\nU Matrix:\n[[4.  1. ]\n [0.  2.5]]",
+        "result": "Solution: [1.9 1.4]",
+        "date": "2026-11-24 20:23:42"
+    },
+    {
+        "method": "Doolittle Method",
+        "inputs": "L Matrix:\n[[1.  0. ]\n [0.5 1. ]]\n\nU Matrix:\n[[4.  1. ]\n [0.  2.5]]",
+        "result": "Solution: [1.9 1.4]",
+        "date": "2026-11-24 20:17:45"
+    },
+    {
+        "method": "Jacobi Method",
+        "inputs": "Iterations: 13\nFinal Error: 5.71559213533579e-05\nConverged: True",
+        "result": "Solution: [1.9000075  1.40002715] | Converged: True",
+        "date": "2026-11-24 20:15:33"
+    },
+    {
+        "method": "Doolittle Method",
+        "inputs": "L Matrix:\n[[1.  0. ]\n [0.5 1. ]]\n\nU Matrix:\n[[4.  1. ]\n [0.  2.5]]",
+        "result": "Solution: [1.9 1.4]",
+        "date": "2026-11-24 20:15:21"
+    },
+    {
+        "method": "Bisection Method",
+        "inputs": "Function: x**3 - x - 2\nApproximate Root: 1.52142333984375\nFunction Value: 0.0002593542519662151",
+        "result": "Approximate Root: 1.52142334",
+        "date": "2026-11-24 20:15:01"
+    },
+    {
+        "method": "Doolittle Method",
+        "inputs": "L Matrix:\n[[1.  0. ]\n [0.5 1. ]]\n\nU Matrix:\n[[4.  1. ]\n [0.  2.5]]",
+        "result": "Solution: [1.9 1.4]",
+        "date": "2026-11-24 20:12:36"
+    },
+    {
+        "method": "Gauss-Seidel Method",
+        "inputs": "Iterations: 7\nFinal Error: 3.750857338813418e-05\nConverged: True",
+        "result": "Solution: [1.9000075 1.399995 ] | Converged: True",
+        "date": "2026-11-24 20:10:52"
+    },
+    {
+        "method": "Doolittle Method",
+        "inputs": "L Matrix:\n[[1.  0. ]\n [0.5 1. ]]\n\nU Matrix:\n[[4.  1. ]\n [0.  2.5]]",
+        "result": "Solution: [1.9 1.4]",
+        "date": "2026-11-24 20:10:35"
+    }
+]
